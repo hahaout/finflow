@@ -6,7 +6,7 @@ services:
     environment:
       POSTGRES_DB: finflow
       POSTGRES_USER: finflow_app
-      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_PASSWORD: local_dev_only_change_me
     ports:
       - "5432:5432"
     volumes:
@@ -20,8 +20,8 @@ services:
     environment:
       DB_URL: jdbc:postgresql://postgres:5432/finflow
       DB_USERNAME: finflow_app
-      DB_PASSWORD: ${DB_PASSWORD}
-      JWT_SECRET: ${JWT_SECRET}
+      DB_PASSWORD: local_dev_only_change_me
+      JWT_SECRET: MDEyMzQ1Njc4OTAxMjM0NTY3ODkwMTIzNDU2Nzg5MDE=
     ports:
       - "8080:8080"
 
